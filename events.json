@@ -8,14 +8,6 @@
     "image": "images/549808a8eab59fc8e43f6804.webp"
   },
   {
-    "end": "2026-12-15",
-    "title": "الأهلي والاتفاق",
-    "when": "الثلاثاء ١٥ ديسمبر ٢٠٢٦ · ٨:٠٠ مساءً",
-    "venue": "ملعب الأمير عبدالله الفيصل · التذاكر الرسمية",
-    "url": "https://webook.com/ar/events/rsl-26-27-al-ahli-vs-al-ettifaq-151226",
-    "image": "images/ahli.svg"
-  },
-  {
     "end": "2026-12-19",
     "title": "نحييه ونحيّيه · عروض مسرحية ودمى",
     "when": "١٦–١٩ ديسمبر ٢٠٢٦ · يوميًا من ٥:٣٠ إلى ١١ مساءً",
@@ -24,11 +16,35 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2026-12-17",
+    "title": "سيال وينتر · ليلة الخميس",
+    "when": "الخميس ١٧ ديسمبر ٢٠٢٦ · ٩:٠٠ مساءً",
+    "venue": "شاطئ سيال · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/siyal-winter-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2026-12-18",
-    "title": "سيال وينتر",
+    "title": "حفل MRAK مع GLITCH 404",
+    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ٣:٠٠ عصرًا",
+    "venue": "ذا كونتينر · أبحر الشمالية · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/109650/glitch-404-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-18",
+    "title": "سيال وينتر · ليلة الجمعة",
     "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ٩:٠٠ مساءً",
     "venue": "شاطئ سيال · التذاكر",
-    "url": "https://jeddah.platinumlist.net/event-tickets/110817/siyal-winter-in-jeddah-18-dec",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110817/siyal-winter-in-jeddah-18-dec",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-18",
+    "title": "عرض لاين أب الكوميدي",
+    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ٩:٣٠ مساءً",
+    "venue": "ريكسوس أبحر · تفتح الأبواب ٩ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/line-up-show",
     "image": "images/stage.svg"
   },
   {
@@ -43,9 +59,17 @@
     "end": "2026-12-21",
     "title": "الاتحاد والشباب",
     "when": "الاثنين ٢١ ديسمبر ٢٠٢٦ · ٨:٠٠ مساءً",
-    "venue": "ملعب الأمير عبدالله الفيصل · التذاكر الرسمية",
+    "venue": "مدينة الأمير عبدالله الفيصل الرياضية · التذاكر الرسمية",
     "url": "https://webook.com/ar/events/rsl-26-27-al-ittihad-vs-al-shabab-211226",
     "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2026-12-31",
+    "title": "حفل عشاء رأس السنة",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٧:٠٠ مساءً",
+    "venue": "ريكسوس أبحر · تفتح الأبواب ٦ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110469/new-year-gala-dinner-at-rixos-abhur",
+    "image": "images/stage.svg"
   },
   {
     "end": "2026-12-31",
@@ -64,20 +88,28 @@
     "image": "images/stage.svg"
   },
   {
-    "end": "2027-01-16",
-    "title": "شعبنة جدة",
-    "when": "١٣–١٦ يناير ٢٠٢٧",
-    "venue": "تراث حجازي · جدة سوبر دوم · التذاكر",
-    "url": "https://webook.com/ar/events/shabanah-vertex-33-1",
-    "image": "images/245693aef8743ba07f80f1d7.jpeg"
-  },
-  {
     "end": "2027-01-08",
     "title": "الأهلي والدرعية",
     "when": "الجمعة ٨ يناير ٢٠٢٧ · ٨:٠٠ مساءً",
     "venue": "مدينة الأمير عبدالله الفيصل الرياضية · جدول الرابطة",
     "url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
     "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-01-08",
+    "title": "وقف! · كوميديا طلال الشيخي",
+    "when": "الجمعة ٨ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · ١٨ سنة فأكثر · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/109656/wagef-talal-alsheiki-live-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-16",
+    "title": "شعبنة جدة",
+    "when": "١٣–١٦ يناير ٢٠٢٧",
+    "venue": "تراث حجازي · جدة سوبر دوم · التذاكر",
+    "url": "https://webook.com/ar/events/shabanah-vertex-33-1",
+    "image": "images/245693aef8743ba07f80f1d7.jpeg"
   },
   {
     "end": "2027-01-15",
@@ -115,8 +147,8 @@
     "end": "2027-04-17",
     "title": "فورمولا إي جدة",
     "when": "١٦–١٧ أبريل ٢٠٢٧",
-    "venue": "حلبة كورنيش جدة · التذاكر عبر المنظّم، تأكد من تاريخ أبريل قبل الدفع",
-    "url": "https://www.fiaformulae.com/en/tickets",
+    "venue": "حلبة كورنيش جدة · التذاكر الرسمية",
+    "url": "https://webook.com/en/page/formula-e",
     "image": "images/254f3f7764e5e444bb838d3c.webp"
   }
 ]
