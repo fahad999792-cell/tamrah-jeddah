@@ -24,6 +24,22 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2026-12-17",
+    "title": "سهرة · موسيقى وعروض حية",
+    "when": "الخميس ١٧ ديسمبر ٢٠٢٦ · ١٠:٠٠ مساءً",
+    "venue": "مونتانا جدة · تفتح الأبواب ٩ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/sahra-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-17",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "الخميس ١٧ ديسمبر ٢٠٢٦ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110236/stand-up-comedy-night-in-jeddah-17-dec",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2026-12-18",
     "title": "حفل MRAK مع GLITCH 404",
     "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ٣:٠٠ عصرًا",
@@ -48,11 +64,11 @@
     "image": "images/stage.svg"
   },
   {
-    "end": "2026-12-19",
-    "title": "ليلة كوميديا",
-    "when": "السبت ١٩ ديسمبر ٢٠٢٦",
-    "venue": "لاف ستور · المواعيد والتذاكر",
-    "url": "https://webook.com/ar/sa/jeddah/experience/experiences/comedy-night-19-12",
+    "end": "2026-12-18",
+    "title": "غوفالي · أمسية موسيقية",
+    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
+    "venue": "غوفالي جدة · ١٨ سنة فأكثر · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/guvali-in-jeddah",
     "image": "images/stage.svg"
   },
   {
@@ -62,6 +78,14 @@
     "venue": "مدينة الأمير عبدالله الفيصل الرياضية · التذاكر الرسمية",
     "url": "https://webook.com/ar/events/rsl-26-27-al-ittihad-vs-al-shabab-211226",
     "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2026-12-25",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "الجمعة ٢٥ ديسمبر ٢٠٢٦ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110669/stand-up-comedy-night-in-jeddah-25-dec",
+    "image": "images/stage.svg"
   },
   {
     "end": "2026-12-31",
@@ -80,6 +104,14 @@
     "image": "images/ittihad-blue.svg"
   },
   {
+    "end": "2026-12-31",
+    "title": "مدل بيست · حفلة رأس السنة مع ماكس ستايلر",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
+    "venue": "ذا كونتينر · أبحر الشمالية · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110884/mdlbeast-presents-nye-2027-with-max-styler-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2027-01-07",
     "title": "لحد يدري · كوميديا أسامة بازيد",
     "when": "الخميس ٧ يناير ٢٠٢٧ · ٨ مساءً",
@@ -91,7 +123,7 @@
     "end": "2027-01-08",
     "title": "الأهلي والدرعية",
     "when": "الجمعة ٨ يناير ٢٠٢٧ · ٨:٠٠ مساءً",
-    "venue": "مدينة الأمير عبدالله الفيصل الرياضية · جدول الرابطة",
+    "venue": "ملعب الأمير عبدالله الفيصل · جدول الرابطة",
     "url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
     "image": "images/ahli.svg"
   },
@@ -147,8 +179,8 @@
     "end": "2027-04-17",
     "title": "فورمولا إي جدة",
     "when": "١٦–١٧ أبريل ٢٠٢٧",
-    "venue": "حلبة كورنيش جدة · التذاكر الرسمية",
-    "url": "https://webook.com/en/page/formula-e",
+    "venue": "حلبة كورنيش جدة · الموعد الجديد من المنظّم",
+    "url": "https://www.fiaformulae.com/en/news/races/formula-e-announce-2027-calendar-update-for-jeddah-and-sanya-e-prix",
     "image": "images/254f3f7764e5e444bb838d3c.webp"
   }
 ]
