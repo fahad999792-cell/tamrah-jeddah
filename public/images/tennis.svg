@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <defs>
+    <linearGradient id="court" x2=".8" y2="1">
+      <stop stop-color="#418782"/><stop offset="1" stop-color="#144046"/>
+    </linearGradient>
+    <radialGradient id="felt" cx=".3" cy=".25" r=".77">
+      <stop stop-color="#ffffa3"/><stop offset=".65" stop-color="#d5e451"/><stop offset="1" stop-color="#94a931"/>
+    </radialGradient>
+    <clipPath id="edge"><circle r="132"/></clipPath>
+  </defs>
+  <path fill="url(#court)" d="M0 0H480V480H0Z"/>
+  <path fill="#bd603d" d="M0 0H480V30L0 249Z"/>
+  <path stroke="#fff5de" stroke-width="10" fill="none" d="M-10 254 490 25M75 214 207 500M-10 341 490 112"/>
+  <ellipse cx="301" cy="340" rx="143" ry="75" transform="rotate(17 301 340)" opacity=".28"/>
+  <g transform="translate(243 232) rotate(-32)">
+    <circle r="132" fill="url(#felt)"/>
+    <path clip-path="url(#edge)" d="M-54-137Q47-38 148-71M-148 71Q-47 38 54 137" fill="none" stroke="#fffcec" stroke-width="14"/>
+  </g>
+</svg>

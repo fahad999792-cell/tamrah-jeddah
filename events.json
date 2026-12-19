@@ -2,7 +2,7 @@
   {
     "end": "2026-12-31",
     "title": "معرض تصوير المسافات",
-    "when": "حتى ٣١ ديسمبر ٢٠٢٦",
+    "when": "حتى ٣١ ديسمبر ٢٠٢٦ · ١٠ صباحًا إلى ١٠ مساءً",
     "venue": "متحف البحر الأحمر · البلد · مغلق الاثنين · التذاكر",
     "url": "https://webook.com/ar/events/photographing-86distance-moc89",
     "image": "images/549808a8eab59fc8e43f6804.webp"
@@ -13,46 +13,6 @@
     "when": "١٦–١٩ ديسمبر ٢٠٢٦ · يوميًا من ٥:٣٠ إلى ١١ مساءً",
     "venue": "جدة آرت بروميناد · تفاصيل الفعالية",
     "url": "https://www.spa.gov.sa/N2718651",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-18",
-    "title": "حفل MRAK مع GLITCH 404",
-    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ٣:٠٠ عصرًا",
-    "venue": "ذا كونتينر · أبحر الشمالية · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/109650/glitch-404-jeddah",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-18",
-    "title": "سيال وينتر · ليلة الجمعة",
-    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ٩:٠٠ مساءً",
-    "venue": "شاطئ سيال · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110817/siyal-winter-in-jeddah-18-dec",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-18",
-    "title": "عرض لاين أب الكوميدي",
-    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ٩:٣٠ مساءً",
-    "venue": "ريكسوس أبحر · تفتح الأبواب ٩ مساءً · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/line-up-show",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-18",
-    "title": "غوفالي · أمسية موسيقية",
-    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
-    "venue": "غوفالي جدة · ١٨ سنة فأكثر · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/guvali-in-jeddah",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-18",
-    "title": "سفرجل · سكتشات كوميدية سعودية",
-    "when": "الجمعة ١٨ ديسمبر ٢٠٢٦ · ١٠:٤٠ مساءً",
-    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110284/safarjal-in-jeddah-18-dec",
     "image": "images/stage.svg"
   },
   {
@@ -80,6 +40,22 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2026-12-26",
+    "title": "بطولة التنس المفتوحة في جدة",
+    "when": "٢٥–٢٦ ديسمبر ٢٠٢٦",
+    "venue": "نادي ذا بالمز راكيت · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/105506/tennis-open-in-jeddah",
+    "image": "images/tennis.svg"
+  },
+  {
+    "end": "2026-12-25",
+    "title": "أوريجنز · أمسية موسيقية",
+    "when": "الجمعة ٢٥ ديسمبر ٢٠٢٦ · تفتح الأبواب ٨ مساءً",
+    "venue": "ناتشي بيتش · فوق ١٨ سنة · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/weekends-experience",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2026-12-25",
     "title": "ليلة ستاند أب كوميدي",
     "when": "الجمعة ٢٥ ديسمبر ٢٠٢٦ · ٨:٣٠ مساءً",
@@ -93,6 +69,14 @@
     "when": "الجمعة ٢٥ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
     "venue": "مسرح ملاهي الشلال · فوق ١٦ سنة · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/110952/yanbuawi-night-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-25",
+    "title": "بي دي هاوس · أمسية موسيقية",
+    "when": "الجمعة ٢٥ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩ مساءً",
+    "venue": "بي دي ويرهاوس · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110949/bd-house-in-jeddah-25-dec",
     "image": "images/stage.svg"
   },
   {
@@ -137,10 +121,34 @@
   },
   {
     "end": "2026-12-31",
+    "title": "كيموشن ومارينو كانال · حفلة رأس السنة",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٩:٠٠ مساءً",
+    "venue": "منتجع لابلاج · ٢١ سنة فأكثر · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110951/obe-nye-party-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
+    "title": "جوك بوكس · ليلة رأس السنة",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩ مساءً",
+    "venue": "بي دي ويرهاوس · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110824/bd-house-in-jeddah-31-dec",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
     "title": "ليلة ستاند أب كوميدي",
     "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ١٠:٣٠ مساءً",
     "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠ مساءً · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/110695/stand-up-comedy-night-in-jeddah-31-dec",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-01",
+    "title": "آي إيه إكسكلوسيفز · أمسية موسيقية",
+    "when": "الجمعة ١ يناير ٢٠٢٧ · تفتح الأبواب ٨ مساءً",
+    "venue": "شاطئ بوهو · فوق ١٨ سنة · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110708/ia-exclusives-006-boho-beach",
     "image": "images/stage.svg"
   },
   {
@@ -214,6 +222,14 @@
     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية · جدول الرابطة",
     "url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
     "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-01-30",
+    "title": "معرض فت إكسبو · الرياضة واللياقة",
+    "when": "٢٨–٣٠ يناير ٢٠٢٧ · تفتح الأبواب ٥ مساءً يوم الافتتاح",
+    "venue": "جدة سوبر دوم · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/fit-expo",
+    "image": "images/1f0205dbe9762f1f8368fd7f.jpeg"
   },
   {
     "end": "2027-01-28",
