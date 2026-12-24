@@ -10,9 +10,17 @@
   {
     "end": "2027-01-15",
     "title": "بلدة الكاوبوي · عروض وأنشطة عائلية",
-    "when": "حتى الجمعة ١٥ يناير ٢٠٢٧",
+    "when": "حتى ١٥ يناير ٢٠٢٧ · ٥ مساءً حتى ١ صباحًا",
     "venue": "طريق الملك عبدالعزيز الفرعي · بعض العروض برسوم إضافية · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/cowboy-town-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
+    "title": "كرنفال العرب · باقة ٤ تجارب",
+    "when": "حتى ٣١ ديسمبر ٢٠٢٦ · ٥ مساءً حتى ١٢:٣٠ بعد منتصف الليل",
+    "venue": "خلف مجمع العرب · دخول المنطقة مجاني والتجارب بتذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/arabian-carnival-jeddah",
     "image": "images/stage.svg"
   },
   {
@@ -66,8 +74,8 @@
   {
     "end": "2026-12-24",
     "title": "ليلة الشموع · عشاء على البحر",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦",
-    "venue": "منتجع لا بلايا · أبحر · اختر الوقت عند الحجز",
+    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · ٩ حتى ١١ مساءً",
+    "venue": "منتجع لا بلايا · أبحر · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/110992/candle-night-at-la-playa-resort-in-jeddah",
     "image": "images/stage.svg"
   },
@@ -274,8 +282,8 @@
   {
     "end": "2026-12-31",
     "title": "ليلة الشموع · عشاء على البحر",
-    "when": "الخميس ٣١ ديسمبر ٢٠٢٦",
-    "venue": "منتجع لا بلايا · أبحر · اختر الوقت عند الحجز",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٩ حتى ١١ مساءً",
+    "venue": "منتجع لا بلايا · أبحر · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/110992/candle-night-at-la-playa-resort-in-jeddah",
     "image": "images/stage.svg"
   },
@@ -313,6 +321,14 @@
   },
   {
     "end": "2027-01-08",
+    "title": "ليالي كورالا · الموسم الخامس",
+    "when": "الخميس والجمعة ٧ و٨ يناير ٢٠٢٧",
+    "venue": "مسرح شجن بجمعية أدبي جدة · ١٤ سنة فأكثر · التذاكر",
+    "url": "https://webook.com/ar/sa/jeddah/music-events/events/choralla-nights-season-5-tickets26",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-08",
     "title": "الأهلي والدرعية",
     "when": "الجمعة ٨ يناير ٢٠٢٧ · ٨:٠٠ مساءً",
     "venue": "ملعب الأمير عبدالله الفيصل · التذاكر الرسمية",
@@ -325,6 +341,22 @@
     "when": "الجمعة ٨ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
     "venue": "مسرح ذا ستوري تيلرز · ١٨ سنة فأكثر · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/109656/wagef-talal-alsheiki-live-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-09",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "السبت ٩ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111102/stand-up-comedy-night-in-jeddah-09-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-11",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "الاثنين ١١ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111103/stand-up-comedy-night-in-jeddah-11-jan",
     "image": "images/stage.svg"
   },
   {
@@ -366,6 +398,14 @@
     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية · جدول الرابطة",
     "url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
     "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2027-01-15",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "الجمعة ١٥ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111104/stand-up-comedy-night-in-jeddah-15-jan",
+    "image": "images/stage.svg"
   },
   {
     "end": "2027-01-17",
@@ -417,8 +457,8 @@
   },
   {
     "end": "2027-01-22",
-    "title": "ألحان نحبها ومعكم نغنيها · ليالي الفن",
-    "when": "الجمعة ٢٢ يناير ٢٠٢٧ · ٩:٠٠ مساءً",
+    "title": "مقام · ألحان نحبها ومعكم نغنيها",
+    "when": "الجمعة ٢٢ يناير ٢٠٢٧ · ٩ حتى ١١ مساءً",
     "venue": "مسرح شجن بجمعية أدبي جدة · ١٤ سنة فأكثر · التذاكر",
     "url": "https://webook.com/ar/sa/jeddah/music-events/events/melodies-we-love-songs-we-share",
     "image": "images/stage.svg"
@@ -448,6 +488,14 @@
     "image": "images/ahli.svg"
   },
   {
+    "end": "2027-01-28",
+    "title": "حفل ماريلين نعمان",
+    "when": "الخميس ٢٨ يناير ٢٠٢٧ · ٩:٠٠ مساءً",
+    "venue": "هيلتون جدة · تفتح الأبواب ٧:٣٠ مساءً · ٨ سنوات فأكثر · التذاكر",
+    "url": "https://webook.com/ar/sa/jeddah/music-events/events/marilyne-naaman-live-in-jeddah-tickets27",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2027-01-29",
     "title": "الاتحاد والفتح",
     "when": "الجمعة ٢٩ يناير ٢٠٢٧ · ٨:٠٠ مساءً",
@@ -474,9 +522,9 @@
   {
     "end": "2027-04-17",
     "title": "فورمولا إي جدة",
-    "when": "١٦–١٧ أبريل ٢٠٢٧",
-    "venue": "حلبة كورنيش جدة · الموعد الجديد من المنظّم",
-    "url": "https://www.fiaformulae.com/en/news/races/formula-e-announce-2027-calendar-update-for-jeddah-and-sanya-e-prix",
+    "when": "١٦–١٧ أبريل ٢٠٢٧ · ينطلق السباق ٨:٠٥ مساءً في اليومين",
+    "venue": "حلبة كورنيش جدة · تفتح الأبواب ٢:٣٠ ظهرًا · التذاكر",
+    "url": "https://webook.com/ar/page/formula-e",
     "image": "images/254f3f7764e5e444bb838d3c.webp"
   }
 ]
