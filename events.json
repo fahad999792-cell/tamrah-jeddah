@@ -24,62 +24,6 @@
     "image": "images/stage.svg"
   },
   {
-    "end": "2026-12-24",
-    "title": "مايند والحكمة · الدرجة الثانية للسيدات",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · ٣:٤٥ عصرًا",
-    "venue": "ملعب لايف ستايل ٣٠٥ · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110591/mind-x-alhikma",
-    "image": "images/ittihad-blue.svg"
-  },
-  {
-    "end": "2026-12-24",
-    "title": "منجم المواهب والقادة · الدرجة الثانية للسيدات",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · ٧:٣٠ مساءً",
-    "venue": "ملعب لايف ستايل ٣٠٥ · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110592/manjam-almawahib-x-leaders",
-    "image": "images/ittihad-blue.svg"
-  },
-  {
-    "end": "2026-12-24",
-    "title": "ليلة حضرمية · فرقة كُرد",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
-    "venue": "مسرح ملاهي الشلال · فوق ١٦ سنة · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110948/hadhrami-night-in-jeddah",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-24",
-    "title": "شتاء سيال · أمسية موسيقية",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
-    "venue": "شاطئ سيال · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110984/siyal-winter-in-jeddah-24-dec",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-24",
-    "title": "ليلة مونتانا · أمسية موسيقية",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
-    "venue": "مونتانا · الحمدانية · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111013/montana-night-in-jeddah",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-24",
-    "title": "أكمل الفراغ التالي · كوميديا ارتجالية",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · ٩:٣٠ مساءً",
-    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٩ مساءً · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110238/fill-in-the-blank-in-jeddah-24-dec",
-    "image": "images/stage.svg"
-  },
-  {
-    "end": "2026-12-24",
-    "title": "ليلة الشموع · عشاء على البحر",
-    "when": "الخميس ٢٤ ديسمبر ٢٠٢٦ · ٩ حتى ١١ مساءً",
-    "venue": "منتجع لا بلايا · أبحر · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/110992/candle-night-at-la-playa-resort-in-jeddah",
-    "image": "images/stage.svg"
-  },
-  {
     "end": "2026-12-26",
     "title": "بطولة التنس المفتوحة في جدة",
     "when": "٢٥–٢٦ ديسمبر ٢٠٢٦ · ٤ عصرًا حتى ١٠:٣٠ مساءً",
@@ -113,9 +57,17 @@
   },
   {
     "end": "2026-12-25",
+    "title": "الاتحاد والهلال · الدوري الممتاز للكرة الطائرة",
+    "when": "الجمعة ٢٥ ديسمبر ٢٠٢٦ · ٦:٠٠ مساءً",
+    "venue": "الصالات الرياضية الخضراء · التذاكر الرسمية",
+    "url": "https://tickets.ittihadclub.sa/ar/event/saudi-volleyball-premier-league-al-ittihad-vs-al-hilal",
+    "image": "images/volleyball.svg"
+  },
+  {
+    "end": "2026-12-25",
     "title": "الاتحاد والنصر · ناشئات تحت ١٧ سنة",
     "when": "الجمعة ٢٥ ديسمبر ٢٠٢٦ · ٦:٣٠ مساءً",
-    "venue": "الملعب الرديف رقم ٢ بنادي الاتحاد · التذاكر",
+    "venue": "نادي الاتحاد · جدول الاتحاد السعودي يذكر ملعب ١ والتذاكر تذكر ملعب ٢، تأكّد قبل التوجّه",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/108710/al-ittihad-x-al-nassr",
     "image": "images/ittihad.svg"
   },
@@ -184,6 +136,14 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2026-12-26",
+    "title": "جدة وأبها · دوري الدرجة الأولى تحت ١٦ سنة",
+    "when": "السبت ٢٦ ديسمبر ٢٠٢٦ · ٤:٠٠ عصرًا",
+    "venue": "ملعب نادي جدة · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2026-12-26",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
     "end": "2026-12-31",
     "title": "المهرجان السعودي للسيارات",
     "when": "٣٠–٣١ ديسمبر ٢٠٢٦ · ٦ مساءً حتى ١ صباحًا",
@@ -241,10 +201,26 @@
   },
   {
     "end": "2026-12-31",
+    "title": "وايت نايت · ليلة رأس السنة",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٨ مساءً حتى ٢ صباحًا",
+    "venue": "بلو هورس البحر · أبحر الشمالية · ١٦ سنة فأكثر · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111179/white-night-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
     "title": "سفانة شو · كوميديا وارتجال",
     "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٨:٣٠ مساءً",
     "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/safana-show-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
+    "title": "شتاء سيال · ليلة رأس السنة",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٩ مساءً حتى ٣ صباحًا",
+    "venue": "شاطئ سيال · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111081/siyal-winter-in-jeddah-31-dec",
     "image": "images/stage.svg"
   },
   {
@@ -289,6 +265,14 @@
   },
   {
     "end": "2027-01-01",
+    "title": "الأهلي والنصر · ناشئات تحت ١٧ سنة",
+    "when": "الجمعة ١ يناير ٢٠٢٧ · ٦:٣٠ مساءً",
+    "venue": "ملعب أكاديمية الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-01-01",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-01-01",
     "title": "آي إيه إكسكلوسيفز · أمسية موسيقية",
     "when": "الجمعة ١ يناير ٢٠٢٧ · تفتح الأبواب ٨ مساءً",
     "venue": "شاطئ بوهو · فوق ١٨ سنة · التذاكر",
@@ -313,6 +297,30 @@
   },
   {
     "end": "2027-01-07",
+    "title": "منجم المواهب ومايند · الدرجة الثانية للسيدات",
+    "when": "الخميس ٧ يناير ٢٠٢٧ · ٣:٤٥ عصرًا",
+    "venue": "ملعب لايف ستايل ٣٠٥ · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111117/manjam-almawahib-x-mind",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-01-07",
+    "title": "جدة يونايتد والهلال · ناشئات تحت ١٧ سنة",
+    "when": "الخميس ٧ يناير ٢٠٢٧ · ٦:٣٥ مساءً",
+    "venue": "ملعب جدة يونايتد · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-01-07",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-01-07",
+    "title": "القادة والحكمة · الدرجة الثانية للسيدات",
+    "when": "الخميس ٧ يناير ٢٠٢٧ · ٧:٣٠ مساءً",
+    "venue": "ملعب لايف ستايل ٣٠٥ · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111166/leaders-x-alhikma",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-01-07",
     "title": "لحد يدري · كوميديا أسامة بازيد",
     "when": "الخميس ٧ يناير ٢٠٢٧ · ٨ مساءً",
     "venue": "مسرح ذا ستوري تيلرز · ١٨ سنة فأكثر · التذاكر",
@@ -326,6 +334,14 @@
     "venue": "مسرح شجن بجمعية أدبي جدة · ١٤ سنة فأكثر · التذاكر",
     "url": "https://webook.com/ar/sa/jeddah/music-events/events/choralla-nights-season-5-tickets26",
     "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-08",
+    "title": "نجمة جدة والقادسية · ناشئات تحت ١٧ سنة",
+    "when": "الجمعة ٨ يناير ٢٠٢٧ · ٣:٥٠ عصرًا",
+    "venue": "ملعب أكاديمية O15 · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-01-08",
+    "image": "images/ittihad-blue.svg"
   },
   {
     "end": "2027-01-08",
