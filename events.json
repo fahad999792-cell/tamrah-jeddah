@@ -32,22 +32,6 @@
     "image": "images/stage.svg"
   },
   {
-    "end": "2026-12-26",
-    "title": "جدة وأبها · دوري الدرجة الأولى تحت ١٦ سنة",
-    "when": "السبت ٢٦ ديسمبر ٢٠٢٦ · ٤:٠٠ عصرًا",
-    "venue": "ملعب نادي جدة · جدول الاتحاد السعودي",
-    "url": "https://saff.com.sa/Match-Calendar?date=2026-12-26",
-    "image": "images/ittihad-blue.svg"
-  },
-  {
-    "end": "2026-12-26",
-    "title": "بطولة التنس المفتوحة في جدة",
-    "when": "السبت ٢٦ ديسمبر ٢٠٢٦ · الجلسة الختامية ٦:٠٠ مساءً",
-    "venue": "نادي ذا بالمز راكيت · التذاكر",
-    "url": "https://jeddah.platinumlist.net/ar/event-tickets/105506/tennis-open-in-jeddah",
-    "image": "images/tennis.svg"
-  },
-  {
     "end": "2026-12-31",
     "title": "المهرجان السعودي للسيارات",
     "when": "٣٠–٣١ ديسمبر ٢٠٢٦ · ٦ مساءً حتى ١ صباحًا",
@@ -112,10 +96,10 @@
     "image": "images/stage.svg"
   },
   {
-    "end": "2026-12-31",
-    "title": "وايت نايت · ليلة رأس السنة",
-    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٨ مساءً حتى ٢ صباحًا",
-    "venue": "بلو هورس البحر · أبحر الشمالية · نفدت التذاكر",
+    "end": "2027-01-01",
+    "title": "وايت نايت · ليلتا رأس السنة",
+    "when": "٣١ ديسمبر ٢٠٢٦ و١ يناير ٢٠٢٧ · ٨ مساءً حتى ٢ صباحًا",
+    "venue": "بلو هورس البحر · أبحر الشمالية · اختر الليلة عند الحجز",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/111179/white-night-in-jeddah",
     "image": "images/stage.svg"
   },
@@ -130,8 +114,8 @@
   {
     "end": "2026-12-31",
     "title": "مدل بيست · حفلة رأس السنة مع ماكس ستايلر",
-    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
-    "venue": "ذا كونتينر · أبحر الشمالية · التذاكر",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · يبدأ الدي جي ١٠:٠٠ مساءً",
+    "venue": "ذا كونتينر · أبحر الشمالية · تفتح الأبواب ٩ مساءً · ١٨ سنة فأكثر · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/110884/mdlbeast-presents-nye-2027-with-max-styler-in-jeddah",
     "image": "images/stage.svg"
   },
@@ -512,12 +496,84 @@
     "image": "images/ittihad-blue.svg"
   },
   {
+    "end": "2027-02-04",
+    "title": "الأهلي والقادسية · ربع نهائي كأس الاتحاد السعودي للسيدات",
+    "when": "الخميس ٤ فبراير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "ملعب النادي الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Championships/live-383",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-05",
+    "title": "الاتحاد والهلال · الدوري الممتاز تحت ١٥ سنة",
+    "when": "الجمعة ٥ فبراير ٢٠٢٧ · ٤:١٠ عصرًا",
+    "venue": "الملعب الرديف رقم ٢ بنادي الاتحاد · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-05",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-02-05",
+    "title": "الأهلي والهلال · ناشئات تحت ١٧ سنة",
+    "when": "الجمعة ٥ فبراير ٢٠٢٧ · ٤:١٠ عصرًا",
+    "venue": "ملعب أكاديمية الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-05",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-05",
+    "title": "نجمة جدة وجدة يونايتد · ناشئات تحت ١٧ سنة",
+    "when": "الجمعة ٥ فبراير ٢٠٢٧ · ٤:١٠ عصرًا",
+    "venue": "ملعب أكاديمية O15 · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-05",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-02-05",
+    "title": "الاتحاد والترجي · ربع نهائي كأس الاتحاد السعودي للسيدات",
+    "when": "الجمعة ٥ فبراير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "ملعب نادي الاتحاد · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Championships/live-383",
+    "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2027-02-06",
+    "title": "الاتحاد والاتفاق · الدوري الممتاز تحت ١٨ سنة",
+    "when": "السبت ٦ فبراير ٢٠٢٧ · ٦:٥٥ مساءً",
+    "venue": "ملعب نادي الاتحاد رقم ١ · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-06",
+    "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2027-02-07",
+    "title": "الأهلي والفيصلي · دوري النخبة تحت ٢١ سنة",
+    "when": "الأحد ٧ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب النادي الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-07",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-08",
+    "title": "جدة والعلا · دوري الدرجة الأولى",
+    "when": "الاثنين ٨ فبراير ٢٠٢٧ · ٤:١٥ عصرًا",
+    "venue": "ملعب نادي جدة · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-08",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
     "end": "2027-02-08",
     "title": "الاتحاد والغرافة · دوري أبطال آسيا للنخبة",
     "when": "الاثنين ٨ فبراير ٢٠٢٧ · ٩:١٥ مساءً",
     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية · جدول الاتحاد الآسيوي",
     "url": "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/261111-ACL-Elite-LS---Match-Schedule-(updated).pdf",
     "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2027-02-08",
+    "title": "الاتحاد والهلال · دوري النخبة تحت ٢١ سنة",
+    "when": "الاثنين ٨ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب نادي الاتحاد · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-08",
+    "image": "images/ittihad-blue.svg"
   },
   {
     "end": "2027-02-15",
