@@ -105,6 +105,22 @@
   },
   {
     "end": "2026-12-31",
+    "title": "ليلة حضرمية · فرقة كُرد",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · تفتح الأبواب ٩:٠٠ مساءً",
+    "venue": "مسرح ملاهي الشلال · فوق ١٦ سنة · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111205/hadhrami-night-in-jeddah-31-dec",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
+    "title": "ليلة مونتانا · أمسية موسيقية",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٩ مساءً حتى ٣:٣٠ صباحًا",
+    "venue": "مونتانا · الحمدانية · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111204/montana-night-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
     "title": "شتاء سيال · ليلة رأس السنة",
     "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · ٩ مساءً حتى ٣ صباحًا",
     "venue": "شاطئ سيال · التذاكر",
@@ -181,6 +197,30 @@
     "when": "الجمعة ١ يناير ٢٠٢٧ · ٩:٠٠ مساءً",
     "venue": "مسرح شجن بجمعية أدبي جدة · ١٤ سنة فأكثر · التذاكر",
     "url": "https://webook.com/ar/sa/jeddah/music-events/events/night-borhan-nights-art",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-01",
+    "title": "ليلة حضرمية · فرقة كُرد",
+    "when": "الجمعة ١ يناير ٢٠٢٧ · تفتح الأبواب ٩:٠٠ مساءً",
+    "venue": "مسرح ملاهي الشلال · فوق ١٦ سنة · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111206/hadhrami-night-in-jeddah-01-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-01",
+    "title": "ليلة مونتانا · أمسية موسيقية",
+    "when": "الجمعة ١ يناير ٢٠٢٧ · ٩ مساءً حتى ٣:٣٠ صباحًا",
+    "venue": "مونتانا · الحمدانية · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111218/montana-night-in-jeddah-01-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-01",
+    "title": "بي دي هاوس · أمسية موسيقية",
+    "when": "الجمعة ١ يناير ٢٠٢٧ · تفتح الأبواب ٩:٠٠ مساءً",
+    "venue": "بي دي ويرهاوس · الزمرد · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111201/bd-house-in-jeddah-1-jan",
     "image": "images/stage.svg"
   },
   {
@@ -264,6 +304,14 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2027-01-08",
+    "title": "سفرجل · سكتشات كوميدية سعودية",
+    "when": "الجمعة ٨ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111210/safarjal-in-jeddah-08-jan",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2027-01-09",
     "title": "ليلة ستاند أب كوميدي",
     "when": "السبت ٩ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
@@ -286,6 +334,14 @@
     "venue": "تراث حجازي · جدة سوبر دوم · التذاكر",
     "url": "https://webook.com/ar/events/shabanah-vertex-33-1",
     "image": "images/245693aef8743ba07f80f1d7.jpeg"
+  },
+  {
+    "end": "2027-01-13",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "الأربعاء ١٣ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111208/stand-up-comedy-night-in-jeddah-13-jan",
+    "image": "images/stage.svg"
   },
   {
     "end": "2027-01-14",
@@ -312,11 +368,19 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2027-01-14",
+    "title": "تكوة · ستاند أب كوميدي مع شاكر الشريف",
+    "when": "الخميس ١٤ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111209/stand-up-comedy-show-with-shaker-al-sharif-in-jeddah-january-14",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2027-01-15",
     "title": "الاتحاد والقادسية",
     "when": "الجمعة ١٥ يناير ٢٠٢٧ · ٨:٠٠ مساءً",
-    "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية · جدول الرابطة",
-    "url": "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
+    "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية · التذاكر الرسمية",
+    "url": "https://tickets.ittihadclub.sa/ar/event/rsl-26-27-al-ittihad-vs-al-qadsiah",
     "image": "images/ittihad.svg"
   },
   {
@@ -325,6 +389,30 @@
     "when": "الجمعة ١٥ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
     "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/111104/stand-up-comedy-night-in-jeddah-15-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-15",
+    "title": "سلام سلام يا أهل جدة · محمد هاشم",
+    "when": "الجمعة ١٥ يناير ٢٠٢٧ · ٩:٠٠ مساءً",
+    "venue": "مسرح شجن بجمعية أدبي جدة · ١٤ سنة فأكثر · التذاكر",
+    "url": "https://webook.com/ar/SA/jeddah/music-events/events/salam-salam-ya-ahl-jeddah-nights",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-15",
+    "title": "سفرجل · سكتشات كوميدية سعودية",
+    "when": "الجمعة ١٥ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111211/safarjal-in-jeddah-15-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-16",
+    "title": "بوش لايف · عرض كوميدي",
+    "when": "السبت ١٦ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111198/boosh-live-talking-stagein-jeddah-16-jan",
     "image": "images/stage.svg"
   },
   {
@@ -576,12 +664,92 @@
     "image": "images/ittihad-blue.svg"
   },
   {
+    "end": "2027-02-11",
+    "title": "الاتحاد والفيحاء · الدوري الممتاز تحت ١٧ سنة",
+    "when": "الخميس ١١ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب نادي الاتحاد رقم ١ · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-11",
+    "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2027-02-11",
+    "title": "نجمة جدة والهلال · ناشئات تحت ١٧ سنة",
+    "when": "الخميس ١١ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب أكاديمية O15 · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-11",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-02-12",
+    "title": "الشمس وشعلة الشرقية · الدرجة الأولى للسيدات",
+    "when": "الجمعة ١٢ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب أكاديمية O15 · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-12",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-02-12",
+    "title": "الاتحاد والعلا · ناشئات تحت ١٧ سنة",
+    "when": "الجمعة ١٢ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب نادي الاتحاد رقم ١ · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-12",
+    "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2027-02-12",
+    "title": "جدة يونايتد والقادسية · ناشئات تحت ١٧ سنة",
+    "when": "الجمعة ١٢ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب جدة يونايتد · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-12",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-02-13",
+    "title": "نجمة جدة واليرموك · الدرجة الأولى للسيدات",
+    "when": "السبت ١٣ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب أكاديمية O15 · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-13",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
     "end": "2027-02-15",
     "title": "الأهلي والعين · دوري أبطال آسيا للنخبة",
     "when": "الاثنين ١٥ فبراير ٢٠٢٧ · ٩:١٥ مساءً",
     "venue": "ملعب الإنماء بمدينة الملك عبدالله الرياضية · جدول الاتحاد الآسيوي",
     "url": "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/261111-ACL-Elite-LS---Match-Schedule-(updated).pdf",
     "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-19",
+    "title": "الأهلي والنصر · الدوري الممتاز تحت ١٧ سنة",
+    "when": "الجمعة ١٩ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "الملعب الرديف بالنادي الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-19",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-20",
+    "title": "الأهلي والنصر · الدوري الممتاز تحت ١٨ سنة",
+    "when": "السبت ٢٠ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "الملعب الرديف بالنادي الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-20",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-24",
+    "title": "الأهلي والهلال · الدوري الممتاز تحت ١٨ سنة",
+    "when": "الأربعاء ٢٤ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "الملعب الرديف بالنادي الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-24",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-24",
+    "title": "الاتحاد والشباب · الدوري الممتاز تحت ١٨ سنة",
+    "when": "الأربعاء ٢٤ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب نادي الاتحاد رقم ١ · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-24",
+    "image": "images/ittihad.svg"
   },
   {
     "end": "2027-04-17",
