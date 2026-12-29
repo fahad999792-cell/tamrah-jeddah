@@ -233,6 +233,14 @@
   },
   {
     "end": "2027-01-06",
+    "title": "معسكر الرياضات المائية للأطفال والناشئين",
+    "when": "٣–٦ يناير ٢٠٢٧ · ٩ صباحًا حتى ٣ عصرًا",
+    "venue": "أكاديمية نادي جدة لليخوت · من ٧ إلى ١٥ سنة · الحجز",
+    "url": "https://webook.com/ar/experiences/camp-jyc-winter-water-sports-camp",
+    "image": "images/66ede231f2b3a2ebf10020af.jpeg"
+  },
+  {
+    "end": "2027-01-06",
     "title": "جدة وهجر · دوري الدرجة الأولى",
     "when": "الأربعاء ٦ يناير ٢٠٢٧ · ٦:٣٥ مساءً",
     "venue": "ملعب نادي جدة · جدول الاتحاد السعودي",
@@ -328,6 +336,22 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2027-01-11",
+    "title": "ليلة كاريوكي",
+    "when": "الاثنين ١١ يناير ٢٠٢٧ · ١٠:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111216/karaoke-night-in-jeddah-11-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-12",
+    "title": "ستوري تيلرز يقدم · عرض كوميدي",
+    "when": "الثلاثاء ١٢ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111219/story-tellers-present-in-jeddah-12-jan",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2027-01-16",
     "title": "شعبنة جدة",
     "when": "١٣–١٦ يناير ٢٠٢٧",
@@ -401,6 +425,14 @@
   },
   {
     "end": "2027-01-15",
+    "title": "أمسية كوبليه",
+    "when": "الجمعة ١٥ يناير ٢٠٢٧ · ٩:٠٠ حتى ١١:٤٥ مساءً",
+    "venue": "المبنى المغلق بملاهي الشلال · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111220/couplet-night-in-jeddah",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-15",
     "title": "سفرجل · سكتشات كوميدية سعودية",
     "when": "الجمعة ١٥ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
     "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
@@ -454,6 +486,22 @@
     "venue": "ملعب الصالة الرياضية بمدينة الملك عبدالله الرياضية · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/110997/al-ahli-x-neom",
     "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-01-21",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "الخميس ٢١ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111217/stand-up-comedy-night-in-jeddah-21-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-21",
+    "title": "سفانة شو · كوميديا وارتجال",
+    "when": "الخميس ٢١ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111232/safana-show-in-jeddah-21-jan",
+    "image": "images/stage.svg"
   },
   {
     "end": "2027-01-22",
@@ -617,6 +665,14 @@
   },
   {
     "end": "2027-02-05",
+    "title": "الأهلي والعروبة · الدوري الممتاز تحت ١٧ سنة",
+    "when": "الجمعة ٥ فبراير ٢٠٢٧ · ٤:١٠ عصرًا",
+    "venue": "الملعب الرديف بالنادي الأهلي · جدول الاتحاد السعودي",
+    "url": "https://www.saff.com.sa/Match-Calendar?date=2027-02-05",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-05",
     "title": "الاتحاد والترجي · ربع نهائي كأس الاتحاد السعودي للسيدات",
     "when": "الجمعة ٥ فبراير ٢٠٢٧ · ٨:٣٠ مساءً",
     "venue": "ملعب نادي الاتحاد · جدول الاتحاد السعودي",
@@ -720,6 +776,14 @@
     "image": "images/ahli.svg"
   },
   {
+    "end": "2027-02-16",
+    "title": "الاتحاد والفيحاء · الدوري الممتاز تحت ١٨ سنة",
+    "when": "الثلاثاء ١٦ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب نادي الاتحاد رقم ١ · جدول الاتحاد السعودي",
+    "url": "https://www.saff.com.sa/Match-Calendar?date=2027-02-16",
+    "image": "images/ittihad.svg"
+  },
+  {
     "end": "2027-02-19",
     "title": "الأهلي والنصر · الدوري الممتاز تحت ١٧ سنة",
     "when": "الجمعة ١٩ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
@@ -728,11 +792,59 @@
     "image": "images/ahli.svg"
   },
   {
+    "end": "2027-02-19",
+    "title": "الأهلي وجدة يونايتد · ناشئات تحت ١٧ سنة",
+    "when": "الجمعة ١٩ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب أكاديمية الأهلي · جدول الاتحاد السعودي",
+    "url": "https://www.saff.com.sa/Match-Calendar?date=2027-02-19",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-19",
+    "title": "القنفذة ونجمة جدة · الدرجة الأولى للسيدات",
+    "when": "الجمعة ١٩ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب ماديرا · جدول الاتحاد السعودي",
+    "url": "https://www.saff.com.sa/Match-Calendar?date=2027-02-19",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
     "end": "2027-02-20",
     "title": "الأهلي والنصر · الدوري الممتاز تحت ١٨ سنة",
     "when": "السبت ٢٠ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
     "venue": "الملعب الرديف بالنادي الأهلي · جدول الاتحاد السعودي",
     "url": "https://saff.com.sa/Match-Calendar?date=2027-02-20",
+    "image": "images/ahli.svg"
+  },
+  {
+    "end": "2027-02-20",
+    "title": "الاتحاد ومحايل · الدوري الممتاز تحت ١٨ سنة",
+    "when": "السبت ٢٠ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب نادي الاتحاد رقم ١ · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-20",
+    "image": "images/ittihad.svg"
+  },
+  {
+    "end": "2027-02-22",
+    "title": "الاتحاد والجبلين · دوري النخبة تحت ٢١ سنة",
+    "when": "الاثنين ٢٢ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب نادي الاتحاد · جدول الاتحاد السعودي",
+    "url": "https://www.saff.com.sa/Match-Calendar?date=2027-02-22",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-02-23",
+    "title": "جدة والرائد · دوري الدرجة الأولى",
+    "when": "الثلاثاء ٢٣ فبراير ٢٠٢٧ · ٩:٣٠ مساءً",
+    "venue": "ملعب نادي جدة · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-23",
+    "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-02-23",
+    "title": "الأهلي والأخدود · دوري النخبة تحت ٢١ سنة",
+    "when": "الثلاثاء ٢٣ فبراير ٢٠٢٧ · ١٠:٠٠ مساءً",
+    "venue": "ملعب النادي الأهلي · جدول الاتحاد السعودي",
+    "url": "https://saff.com.sa/Match-Calendar?date=2027-02-23",
     "image": "images/ahli.svg"
   },
   {
