@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <defs>
+    <radialGradient id="velvet" cy=".44"><stop stop-color="#ac5a39"/><stop offset="1" stop-color="#351925"/></radialGradient>
+    <linearGradient id="gold" x2="1" y2=".55"><stop stop-color="#a35329"/><stop offset=".23" stop-color="#ffc96e"/><stop offset=".43" stop-color="#fff3bd"/><stop offset=".68" stop-color="#d7893b"/><stop offset="1" stop-color="#ffe8a1"/></linearGradient>
+    <path id="spark" d="M0-25Q2-2 20 0 2 2 0 25-2 2-20 0-2-2 0-25" fill="#fff7ce"/>
+  </defs>
+  <path fill="url(#velvet)" d="M0 0H480V480H0Z"/>
+  <ellipse cx="240" cy="354" rx="176" ry="19" fill="#240f15" opacity=".45"/>
+  <g transform="rotate(-20 218 251)" fill="none" stroke="url(#gold)">
+    <ellipse cx="200" cy="256" rx="116" ry="83" stroke="#753220" stroke-width="40"/>
+    <ellipse cx="200" cy="250" rx="116" ry="83" stroke-width="33"/>
+    <ellipse cx="200" cy="245" rx="116" ry="78" stroke="#fff2b9" stroke-width="3"/>
+  </g>
+  <g transform="rotate(23 286 255)">
+    <circle cx="286" cy="258" r="88" fill="none" stroke="#753220" stroke-width="28"/>
+    <circle cx="286" cy="253" r="88" fill="none" stroke="url(#gold)" stroke-width="23"/>
+    <path fill="url(#gold)" stroke="#ffc875" stroke-width="4" d="M228 134 254 105H318L344 134 286 192Z"/>
+    <path fill="#fff6c4" d="M228 134 254 105 264 134 286 105 308 134 318 105 344 134Z"/>
+    <path fill="#fff9e2" d="M264 134H308L286 192Z"/>
+  </g>
+  <use href="#spark" x="103" y="161"/><use href="#spark" x="388" y="205"/>
+</svg>

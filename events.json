@@ -16,6 +16,14 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2027-02-10",
+    "title": "ونتر وندرلاند · موسم جدة",
+    "when": "حتى ١٠ فبراير ٢٠٢٧ · آخر دخول ١١ مساءً، والخميس والجمعة منتصف الليل",
+    "venue": "بجوار رد سي مول · الألعاب والعروض · التذاكر",
+    "url": "https://webook.com/ar/sa/jeddah/activities-adventures/zones/winter-wonderland-js27-sela",
+    "image": "images/c02a80851192de5ae2917bd6.jpeg"
+  },
+  {
     "end": "2026-12-31",
     "title": "كرنفال العرب · باقة ٤ تجارب",
     "when": "حتى ٣١ ديسمبر ٢٠٢٦ · ٥ مساءً حتى ١٢:٣٠ بعد منتصف الليل",
@@ -26,8 +34,8 @@
   {
     "end": "2026-12-31",
     "title": "يوم شاطئي مع دي جي · منتجع القرية",
-    "when": "٢٦–٣١ ديسمبر ٢٠٢٦ · ٩ صباحًا حتى ٦ مساءً",
-    "venue": "شاطئ منتجع القرية · الثلاثاء ٢٩ ديسمبر للسيدات · التذاكر",
+    "when": "٣٠–٣١ ديسمبر ٢٠٢٦ · ٩ صباحًا حتى ٦ مساءً",
+    "venue": "شاطئ منتجع القرية · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/107069/soaking-up-the-sun-chilling-in-jeddah",
     "image": "images/stage.svg"
   },
@@ -61,6 +69,14 @@
     "when": "٣١ ديسمبر ٢٠٢٦ و١ يناير ٢٠٢٧ · ٥ مساءً حتى ٢ صباحًا",
     "venue": "مخيم نوكس · ألعاب كرنفال وعروض موسيقية · التذاكر",
     "url": "https://webook.com/ar/sa/jeddah/experience/events/layali-new-year-vibescape-jeddah-sight-scapes-1",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2026-12-31",
+    "title": "العد التنازلي للعام الجديد · كارتل",
+    "when": "الخميس ٣١ ديسمبر ٢٠٢٦ · تفتح الأبواب ٦ مساءً",
+    "venue": "كارتل إنترتينمنت · حي الشاطئ · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111257/the-grand-countdown-new-years-eve-2027-at-carttel",
     "image": "images/stage.svg"
   },
   {
@@ -225,11 +241,27 @@
   },
   {
     "end": "2027-01-01",
+    "title": "شتاء سيال · أمسية موسيقية",
+    "when": "الجمعة ١ يناير ٢٠٢٧ · تفتح الأبواب ٩ مساءً",
+    "venue": "شاطئ سيال · أبحر الشمالية · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111250/siyal-winter-in-jeddah-01-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-01",
     "title": "سفانة شو · كوميديا وارتجال",
     "when": "الجمعة ١ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
     "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
     "url": "https://jeddah.platinumlist.net/ar/event-tickets/safana-show-in-jeddah",
     "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-06",
+    "title": "معرض جدة الدولي للذهب",
+    "when": "٢–٦ يناير ٢٠٢٧ · يوميًا من ٥ إلى ١١ مساءً",
+    "venue": "جدة سوبر دوم · البوابة B · دخول مجاني بالتسجيل لكل يوم",
+    "url": "https://webook.com/ar/sa/jeddah/experience/events/gold-expo",
+    "image": "images/jewelry.svg"
   },
   {
     "end": "2027-01-06",
@@ -521,10 +553,26 @@
   },
   {
     "end": "2027-01-22",
+    "title": "ليلة ستاند أب كوميدي",
+    "when": "الجمعة ٢٢ يناير ٢٠٢٧ · ٨:٣٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ٨ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111236/stand-up-comedy-night-in-jeddah-22-jan",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-22",
     "title": "مقام · ألحان نحبها ومعكم نغنيها",
     "when": "الجمعة ٢٢ يناير ٢٠٢٧ · ٩ حتى ١١ مساءً",
     "venue": "مسرح شجن بجمعية أدبي جدة · ١٤ سنة فأكثر · التذاكر",
     "url": "https://webook.com/ar/sa/jeddah/music-events/events/melodies-we-love-songs-we-share",
+    "image": "images/stage.svg"
+  },
+  {
+    "end": "2027-01-22",
+    "title": "سفرجل · سكتشات كوميدية سعودية",
+    "when": "الجمعة ٢٢ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111237/safarjal-in-jeddah-22-jan",
     "image": "images/stage.svg"
   },
   {
@@ -592,6 +640,14 @@
     "image": "images/stage.svg"
   },
   {
+    "end": "2027-01-28",
+    "title": "تكوة · ستاند أب كوميدي مع شاكر الشريف",
+    "when": "الخميس ٢٨ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111240/stand-up-comedy-show-with-shaker-al-sharif-in-jeddah-january-28",
+    "image": "images/stage.svg"
+  },
+  {
     "end": "2027-01-29",
     "title": "جدة يونايتد والنصر · ناشئات تحت ١٧ سنة",
     "when": "الجمعة ٢٩ يناير ٢٠٢٧ · ٤:١٠ عصرًا",
@@ -630,6 +686,14 @@
     "venue": "ملعب جدة يونايتد · جدول الاتحاد السعودي",
     "url": "https://www.saff.com.sa/Match-Calendar?date=2027-01-29",
     "image": "images/ittihad-blue.svg"
+  },
+  {
+    "end": "2027-01-29",
+    "title": "سفرجل · سكتشات كوميدية سعودية",
+    "when": "الجمعة ٢٩ يناير ٢٠٢٧ · ١٠:٤٠ مساءً",
+    "venue": "مسرح ذا ستوري تيلرز · تفتح الأبواب ١٠:٢٠ مساءً · التذاكر",
+    "url": "https://jeddah.platinumlist.net/ar/event-tickets/111239/safarjal-in-jeddah-29-jan",
+    "image": "images/stage.svg"
   },
   {
     "end": "2027-02-04",
