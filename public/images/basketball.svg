@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <defs>
+    <linearGradient id="court" x2=".35" y2="1">
+      <stop stop-color="#252130"/><stop offset="1" stop-color="#855037"/>
+    </linearGradient>
+    <radialGradient id="leather" cx=".31" cy=".24" r=".77">
+      <stop stop-color="#ffbc54"/><stop offset=".55" stop-color="#ef7226"/><stop offset="1" stop-color="#97320f"/>
+    </radialGradient>
+    <clipPath id="edge"><circle r="141"/></clipPath>
+  </defs>
+  <path fill="url(#court)" d="M0 0H480V480H0Z"/>
+  <g transform="translate(240 240) rotate(-25)">
+    <path fill="#d59927" d="M-148-360H148V0H-148Z"/>
+    <g fill="none" stroke="#ffedc7" stroke-width="7">
+      <path d="M-148-360V0H148V-360M-350 0H350"/>
+      <circle r="148"/><circle cy="-242" r="447"/>
+    </g>
+  </g>
+  <ellipse cx="246" cy="395" rx="146" ry="21" opacity=".33"/>
+  <g transform="translate(240 236) rotate(28)">
+    <circle r="141" fill="url(#leather)" stroke="#43201b" stroke-width="5"/>
+    <path clip-path="url(#edge)" fill="none" stroke="#42251e" stroke-width="10"
+      d="M-142 0Q-14 49 142 0M0-142Q-63 0 0 142M-126-80C-22-82-23 90-127 80M121-82C8-99 10 110 121 82"/>
+  </g>
+</svg>
